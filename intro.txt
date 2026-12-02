@@ -1,3 +1,2 @@
 My name is Amar.
-I am learning Git and GitHub.
-This is my Project P0B practice repository.
+I am learning Git and GitHub
